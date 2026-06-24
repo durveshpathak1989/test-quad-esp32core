@@ -1,3 +1,10 @@
+/*
+ * Name: CPUUtilization.h
+ * Use: Declaration for ESP32 Core 0 and Core 1 CPU utilization monitoring.
+ * Version: 4.0.0
+ * Created by: Durvesh Pathak dp676@cornell.edu
+ */
+
 /**
  * ============================================================
  *  CPUUtilization.h — ESP32 dual-core CPU load monitor
