@@ -1,5 +1,9 @@
 # Test Quad ESP32Core Library
 
+## Explain It Simply
+
+This module watches how busy the ESP32 is. It helps you see if one processor core is working too hard while the drone is flying.
+
 This module contains ESP32 support utilities such as CPU utilization tracking.
 
 ## Pin Map
